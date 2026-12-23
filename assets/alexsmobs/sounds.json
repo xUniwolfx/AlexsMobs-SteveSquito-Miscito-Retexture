@@ -1,0 +1,47 @@
+{
+  "mosquito_loop": {
+    "replace": true,
+    "sounds": []
+  },
+  "mosquito_hurt": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "alexsmobs:mosquito_hurt_0"
+      },
+      {
+        "name": "alexsmobs:mosquito_hurt_1"
+      }
+    ],
+    "subtitle": "alexsmobs.sound.subtitle.mosquito_hurt"
+  },
+  "mosquito_die": {
+    "category": "hostile",
+    "sounds": [
+      {
+        "name": "alexsmobs:mosquito_die_0"
+      },
+      {
+        "name": "alexsmobs:mosquito_die_1"
+      }
+    ],
+    "subtitle": "alexsmobs.sound.subtitle.mosquito_die"
+  },
+  "warped_mosco_idle": {
+    "replace": true,
+    "sounds": []
+  },
+  "warped_mosco_hurt": {
+    "category": "neutral",
+    "replace": true,
+    "sounds": [
+      {
+        "name": "alexsmobs:mosquito_hurt_0"
+      },
+      {
+        "name": "alexsmobs:mosquito_hurt_1"
+      }
+    ],
+    "subtitle": "alexsmobs.sound.subtitle.warped_mosco_hurt"
+  }
+}

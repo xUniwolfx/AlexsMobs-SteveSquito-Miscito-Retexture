@@ -1,0 +1,14 @@
+<NEWLINE>
+<NEWLINE>
+<NEWLINE>
+<NEWLINE>
+The SteveSquito is a powerful, flying insect found in the Crimson Forests of the Nether. This Terrible beast will
+seek out almost any animal as a snack, including people. It first lunges at its prey, and hugs them, drinking
+them up with its McDonalds straw. Once it has had its drink, it will begin to fly and use its straw anganst its prey - shooting air at the
+target.
+<NEWLINE>
+If slain while armored, the SteveSquito can drop a Familiar Bottle. It also can drop its Straw. Both of
+these materials can be used to craft the Super Soaker, a unique weapon that uses Water to deal area of effect
+damage. The Super Soaker uses Familiar Bottles as ammunition.
+<NEWLINE>
+If an overworld, garden variety fly happens to find itself in the nether, it can transform into a ZombiSquito.
